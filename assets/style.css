@@ -188,6 +188,8 @@ h2 a { text-decoration-color: var(--accent); }
 footer { background: linear-gradient(var(--sea), var(--sea-deep)); color: #fff; }
 .fixes { padding-block: clamp(2.25rem, 5vw, 4rem) clamp(2.5rem, 6vw, 4.5rem); }
 .fixes p { max-width: 26em; }
+.fixes .all { margin-top: 2rem; max-width: none; font-weight: 700; }
+.all a { display: inline-block; padding: .4rem 0; }
 .fixes ul { list-style: none; padding: 0; display: grid; gap: 1.5rem; margin-top: 1.25rem; }
 h3 { font-size: 1.1875rem; font-weight: 700; margin-bottom: .2rem; }
 h3 a { display: inline-block; padding: .1rem 0; }
