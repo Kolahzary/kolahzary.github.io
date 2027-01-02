@@ -174,7 +174,9 @@ h2 a { text-decoration-color: var(--accent); }
 .first { display: grid; gap: 1.75rem; }
 .first h2 { font-size: clamp(2.25rem, 5vw, 3.5rem); }
 .first p { font-size: 1.1875rem; }
-.go { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; margin-top: 1.25rem; }
+.first p + p { margin-top: .75rem; }
+.first .go { margin-top: 1.25rem; }
+.go { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem 1.5rem; }
 .go a { color: var(--ink); font-weight: 700; padding: .6rem 0; }
 .go a:first-child { background: var(--accent); color: var(--ground); text-decoration: none; padding: .7rem 1.3rem; border-radius: 2rem; }
 .go a:first-child:hover { background: var(--ink); }
