@@ -1,23 +1,77 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-	<title> Shadman Kolahzary's Personal Website </title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shadman Kolahzary, full-stack developer in Istanbul</title>
+<meta name="description" content="Full-stack developer in Istanbul and tech lead at beije. Small games that really play like the ads, a chat app, a few bots, and fixes in open source projects.">
+<link rel="canonical" href="https://kolahzary.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kolahzary.github.io/">
+<meta property="og:title" content="Shadman Kolahzary">
+<meta property="og:description" content="Full-stack developer in Istanbul. Small games, a chat app, a few bots, and fixes in open source projects.">
+<meta property="og:image" content="https://kolahzary.github.io/assets/preview.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Hey there! I'm Shadman. Beside it, coloured balls rest on a pin in a tall tube.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffc93c" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14172b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
-	<h3> Hey There! </h3>
-	<p> I'm Shadman, </p>
 
-	<h3> Me Elsewhere </h3>
-	<ul>
-		<li><a href="https://www.linkedin.com/in/kolahzary/">LinkedIn</a></li>
-		<li><a href="https://instagram.com/kol.ah">Instagram</a></li>
-		<li><a href="https://github.com/Kolahzary">GitHub</a></li>
-	</ul>
-	
-	<h3> Downloads </h3>
-	<ul>
-		<li><a href="./dl/docs/Jan-2022.pdf">My CV</a></li>
-	</ul>
-	
+<header>
+	<h1>Hey there! <span>I'm Shadman.</span></h1>
+	<p>Full-stack developer in Istanbul, tech lead at <a href="https://github.com/beijeco">beije</a>.</p>
+	<p>I also make small games and bots, and send fixes to open source projects.</p>
+	<nav aria-label="Me elsewhere">
+		<ul>
+			<li><a href="https://www.linkedin.com/in/kolahzary/">LinkedIn</a></li>
+			<li><a href="https://instagram.com/kol.ah">Instagram</a></li>
+			<li><a href="https://github.com/Kolahzary">GitHub</a></li>
+			<li><a href="dl/docs/Jan-2022.pdf">CV (2022)</a></li>
+		</ul>
+	</nav>
+</header>
+
+<!-- A tube with pins. Point at a project, and the pins above it slide out and the balls fall down to it. -->
+<main>
+	<div class="tube" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+
+	<section>
+		<h2><a href="https://kolahzary.github.io/the-ad-was-true/">The ad was true</a></h2>
+		<p>You know the ads with a game that isn't in the game. Here it is: more than forty small ones, free, in the browser.</p>
+		<b class="pin" aria-hidden="true"></b>
+	</section>
+	<section>
+		<h2><a href="https://github.com/Kolahzary/SocketChat">SocketChat</a></h2>
+		<p>A chat app for Windows, server and client, in C# and WPF. Small enough to learn sockets and threads from.</p>
+		<b class="pin" aria-hidden="true"></b>
+	</section>
+	<section>
+		<h2><a href="https://github.com/Kolahzary/Duolingo-bot">Duolingo bot</a></h2>
+		<p>Keeps your streak alive, for people who log in for the number and no longer for the language.</p>
+		<b class="pin" aria-hidden="true"></b>
+	</section>
+	<section>
+		<h2><a href="https://github.com/Kolahzary/telegram-word-masters-cheat-bot-worker">WordMasters cheat bot</a></h2>
+		<p>A Telegram bot that finds every answer in a word game. It runs on Cloudflare Workers.</p>
+		<b class="pin" aria-hidden="true"></b>
+	</section>
+	<section>
+		<h2>Fixes elsewhere</h2>
+		<ul>
+			<li><a href="https://github.com/theothernt/AerialViews/pull/442">AerialViews</a>: more Google TVs</li>
+			<li><a href="https://github.com/sibson/vncdotool/pull/600">vncdotool</a>: tests on macOS</li>
+			<li><a href="https://github.com/win-acme/win-acme/pull/1200">win-acme</a>: Microsoft DNS</li>
+		</ul>
+	</section>
+</main>
+
 </body>
 </html>
